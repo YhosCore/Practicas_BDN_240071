@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "timeline",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\manue\\Escritorio\\git-marco\\Practicas_BDN_240071\\.archify\\timeline-congreso-next26-20261129-131402\\candidate.json",
+    "sha256": "5a3186113e62428d72e3536dcf5d3e1f615df25e009214eb53ecf94fceca6d90",
+    "bytes": 8652
+  },
+  "artifact": {
+    "path": "C:\\Users\\manue\\Escritorio\\git-marco\\Practicas_BDN_240071\\.archify\\timeline-congreso-next26-20261129-131402\\linea-del-tiempo-next-2026.html",
+    "sha256": "82925ccd638bb0db998afc6f3c6b61ef0ec435a7cc212c5badd324f845309850",
+    "bytes": 878388
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\manue\\Escritorio\\git-marco\\Practicas_BDN_240071\\.archify\\timeline-congreso-next26-20261129-131402\\linea-del-tiempo-next-2026.finalize.json",
+    "summaryReceipt": "C:\\Users\\manue\\Escritorio\\git-marco\\Practicas_BDN_240071\\.archify\\timeline-congreso-next26-20261129-131402\\linea-del-tiempo-next-2026.finalize-summary.json",
+    "browserCheckReceipt": "C:\\Users\\manue\\Escritorio\\git-marco\\Practicas_BDN_240071\\.archify\\timeline-congreso-next26-20261129-131402\\linea-del-tiempo-next-2026.browser-check.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.3.2",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.2",
+    "severity": "normal",
+    "summary": "Includes archify-pr in default installs, adds offline in-page update notices with Agent prompts, speeds slow update checks, and polishes PR diagrams.",
+    "checkedAt": "2026-11-29T19:14:57.181Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.2.0 → 3.3.2. A previous check at 2026-11-29T19:14:57.181Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.2. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:932d915f83fdbf44796cc6b20b085455a763491306e1b8dee92047e11dddc0ea"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 3762,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

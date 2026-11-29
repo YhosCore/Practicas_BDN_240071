@@ -1,0 +1,7 @@
+PROMPT - LÍNEA DEL TIEMPO
+
+Crea con Archify una línea del tiempo interactiva en español para el Congreso NEXT 2026, organizada por día y hora. Usa exclusivamente los títulos, fechas, horas, ponentes y lugares incluidos en la lista del programa que te proporcionaré. Conserva literalmente los nombres de las actividades; no inventes horarios de salida, asistencia, fotografías, evidencias ni conclusiones personales. Distingue las conferencias del taller y muestra ponente y lugar en el detalle de cada actividad.
+
+Presenta la línea como las actividades asignadas a Yhostin Manuel Ramírez González, grupo 7A. Aclara que el horario representa el programa y no confirma asistencia. Añade una nota visible de que las capturas, fotos de talleristas y reflexiones personales se incorporarán cuando estén disponibles. Mantén un diseño claro, legible y apto para una entrega académica, con controles de tema y exportación propios de Archify.
+
+Genera el HTML final y conserva también el archivo fuente JSON de Archify.

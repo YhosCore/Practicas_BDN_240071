@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "884f776f-6f53-49d7-adc5-f3d73372a4ea",
+  "status": "current",
+  "command": "deliver",
+  "type": "timeline",
+  "input": "C:\\Users\\manue\\Escritorio\\git-marco\\Practicas_BDN_240071\\.archify\\timeline-congreso-next26-20261129-131402\\candidate.json",
+  "output": "C:\\Users\\manue\\Escritorio\\git-marco\\Practicas_BDN_240071\\.archify\\timeline-congreso-next26-20261129-131402\\linea-del-tiempo-next-2026.html",
+  "specification": {
+    "sha256": "5a3186113e62428d72e3536dcf5d3e1f615df25e009214eb53ecf94fceca6d90",
+    "bytes": 8652
+  },
+  "artifact": {
+    "sha256": "82925ccd638bb0db998afc6f3c6b61ef0ec435a7cc212c5badd324f845309850",
+    "bytes": 878388
+  }
+}
